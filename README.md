@@ -1,6 +1,10 @@
 # PORTAFOLIO PROFESIONAL
 
-Repositorio profesional con ejemplos de trabajos técnicos, principalmente mapas y cartografías, tanto estáticas como interactivas. Las figuras incluidas corresponden a versiones de trabajos técnicos reales en contexto de consultorías, investigaciones y proyectos personales varios. Dichas versiones originales de los mapas presentados aquí comprenden el uso de datos e información privada y confidencial del cliente en cuestión. Por tanto, las cartografías y figuras del presente portafolio corresponden a versiones alternativas de dichos productos, que consideran el uso de datos públicos, para no exponer información. Son visualizaciones versátiles que con código pueden usar todo tipo de datos.
+Colección de mapas y visualizaciones geoespaciales, estáticas e interactivas, elaboradas con Python a partir de datos territoriales.
+
+Los productos mostrados son versiones públicas de trabajos realizados en consultorías, investigaciones y proyectos personales. Los originales usan información privada y confidencial de los clientes, por lo que no pueden publicarse. En su lugar, cada ejemplo reproduce el mismo tipo de análisis o visualización con datos abiertos (INE, SII, Geoportal), de modo que se pueda ver el resultado y revisar cómo está hecho.
+
+El código se presenta como plantilla, por lo que es adaptable a otras comunas, territorios o conjuntos de datos modificando las rutas y los parámetros iniciales de cada código.
 
 ## DATOS UTILIZADOS: 
 
