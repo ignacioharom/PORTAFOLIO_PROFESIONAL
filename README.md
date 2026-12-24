@@ -14,10 +14,10 @@ Obtenida desde: https://censo2024.ine.gob.cl/resultados/
 Obtenida desde: https://censo2024.ine.gob.cl/resultados/
 
 #### 4. Índice de envejecimiento por sexo
-https://censo2024.ine.gob.cl/resultados/
+Obtenida desde: https://censo2024.ine.gob.cl/resultados/
 
 #### 5. Antenas en servicio Ley de Torres
-https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio-ley-de-torres
+Obtenida desde: https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio-ley-de-torres
 
 #### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección)
-https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
+Obtenida desde: https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
