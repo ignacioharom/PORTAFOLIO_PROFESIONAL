@@ -21,3 +21,6 @@ Obtenida desde: https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio
 
 #### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección)
 Obtenida desde: https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
+
+#### 7. Estimaciones y Proyecciones de Población Base 2024 
+Obtenida de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
