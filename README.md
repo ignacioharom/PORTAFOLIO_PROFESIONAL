@@ -51,32 +51,32 @@ Se incluye el documento completo, con sus figuras y tablas, también disponible 
 
 ## DATOS UTILIZADOS 
 
-#### 1. División Política Administrativa 2023 - Infraestructura de Datos Espaciales
+#### 1. División Política Administrativa 2023 - Infraestructura de Datos Espaciales (IDE)
 Recuperado de: https://geoportal.cl/geoportal/catalog/36391/division-politica-administrativa-2023
 
-#### 2. Cartografía País Censo 2024 - Instituto Nacional de Estadísticas
+#### 2. Cartografía País Censo 2024 - Instituto Nacional de Estadísticas (INE)
 Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
-#### 3. Base de microdatos de personas, Censo 2024 - Instituto Nacional de Estadísticas
+#### 3. Base de microdatos de personas, Censo 2024 - Instituto Nacional de Estadísticas (INE)
 Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
-#### 4. Índice de envejecimiento por sexo - Instituto Nacional de Estadísticas
+#### 4. Índice de envejecimiento por sexo - Instituto Nacional de Estadísticas (INE)
 Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
-#### 5. Antenas en servicio Ley de Torres - Infraestructura de Datos Espaciales
+#### 5. Antenas en servicio Ley de Torres - Infraestructura de Datos Espaciales (IDE)
 Recuperado de: https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio-ley-de-torres
 
-#### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección) - Sistema de Impuestos Internos
+#### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección) - Sistema de Impuestos Internos (SII)
 Recuperado de: https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
 
-#### 7. Estimaciones y Proyecciones de Población Base 2024 - Instituto Nacional de Estadísticas 
+#### 7. Estimaciones y Proyecciones de Población Base 2024 - Instituto Nacional de Estadísticas (INE)
 Recuperado de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
 
-#### 8. Siniestros de tránsito por tipo de vehículo - Comisión Nacional de Seguridad de Tránsito 
+#### 8. Siniestros de tránsito por tipo de vehículo - Comisión Nacional de Seguridad de Tránsito (CONASET)
 Recuperado de: https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
 
-#### 9. Delincuencia Año 2025 - Centro de Estudios y Análisis del Delito
+#### 9. Delincuencia Año 2025 - Centro de Estudios y Análisis del Delito (CEAD)
 Recuperado de: https://github.com/bastianolea/delincuencia_chile/tree/main/datos/procesados
 
-#### 10. Áreas Verdes - Ministerio de Vivienda y Urbanismo/Instituto Nacional de Estadísticas
+#### 10. Áreas Verdes - Ministerio de Vivienda y Urbanismo/Instituto Nacional de Estadísticas (MINVU/INE)
 https://ide.minvu.cl/datasets/areas-verdes-minvu-ine/about
