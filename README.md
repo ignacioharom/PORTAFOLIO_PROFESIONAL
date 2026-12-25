@@ -72,7 +72,7 @@ Recuperado de: https://www.sii.cl/servicios_online/1048-cartografia_digital-.htm
 #### 7. Estimaciones y Proyecciones de Población Base 2024 - Instituto Nacional de Estadísticas 
 Recuperado de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
 
-#### 8. Siniestros de tránsito por tipo de vehículo - CONASET 
+#### 8. Siniestros de tránsito por tipo de vehículo - Comisión Nacional de Seguridad de Tránsito 
 Recuperado de: https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
 
 #### 9. Delincuencia Año 2025 - Centro de Estudios y Análisis del Delito
