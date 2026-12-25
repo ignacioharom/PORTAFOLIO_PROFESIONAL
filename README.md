@@ -40,6 +40,15 @@ La segunda figura ("VARIACION_NDVI_LA_GRANJA") compara el NDVI entre mayo de 202
 
 Estos dos productos fueron elaborados en QGIS. Para más detalles del proyecto, referirse a la siguiente web: https://infraestructuraverdesantiago.cl/visor-de-mapas-web/
 
+#### 7. MEMORIA DE TÍTULO: GEOGRAFÍA DE LA DIMENSIÓN EMPRESARIAL DEL ECOSISTEMA DE INNOVACIÓN BIOTECNOLÓGICA EN CHILE CENTRO-SUR
+Memoria para optar al título de Geógrafo de la Universidad de Chile (2025), desarrollada bajo la guía del Dr.(c) Cristián Escobedo Catalán. La investigación analiza cómo se configura territorialmente la dimensión empresarial del ecosistema biotecnológico en la zona centro-sur de Chile (macrozonas centro-sur y sur, y regiones de Valparaíso y Metropolitana), examinando los patrones de aglomeración, especialización y configuración regional de la base empresarial.
+
+Se trabajó con una base anonimizada de 188 empresas biotecnológicas, que fue depurada, estandarizada y georreferenciada (con verificación manual de las coordenadas inconsistentes) mediante Python. El análisis combinó una grilla hexagonal jerárquica H3, cocientes de localización y autocorrelación espacial global, local y bivariada, y se cerró con una síntesis multicriterio para construir tipologías territoriales por región.
+
+Los resultados muestran una distribución desigual de las capacidades empresariales, con alta concentración en polos urbanos, patrones de especialización localizados y predominio de empresas creadas entre 2013 y 2023. Las tipologías identifican ecosistemas consolidados en Valparaíso y la Región Metropolitana, emergentes en Biobío y Ñuble, con potencial estratégico en Maule y Los Lagos, y rezagados en O'Higgins, La Araucanía y Los Ríos. El estudio se limita a la dimensión empresarial del ecosistema, por la disponibilidad de información.
+
+Se incluye el documento completo, con sus figuras y tablas, también disponible oficialmente y de manera abierta en el Repositorio Académico de la Universidad de Chile: https://repositorio.uchile.cl/handle/2250/209168. La base de datos no se incluye, por ser de acceso restringido.
+
 ## DATOS UTILIZADOS 
 
 #### 1. División Política Administrativa 2023 - Infraestructura de Datos Espaciales
