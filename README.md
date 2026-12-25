@@ -6,7 +6,7 @@ Los productos mostrados son versiones públicas de trabajos realizados en consul
 
 El código se presenta como plantilla, por lo que es adaptable a otras comunas, territorios o conjuntos de datos modificando las rutas y los parámetros iniciales de cada script. Para consultar los visores interactivos (que no se ven en el preview o ventana de previsualización de GitHub), basta con descargar los archivos ".html" y abrirlos en un navegador.
 
-## PROYECTOS: 
+## PROYECTOS 
 
 #### 1. TIPOS DE USO/DESTINO DE SITIOS PREDIALES - COMUNA DE PROVIDENCIA
 En el contexto de consultoría, usando datos de la cartografía predial oficial publicada por el Sistema de Impuestos Internos, se elaboraron diversos productos referentes a la descripción y caracterización de los distintos tipos de uso de suelo (siendo el término de "Destino" el que usa oficialmente el SII en sus bases de datos) de los sitios prediales de la comuna de Providencia, en la Región Metropolitana de Santiago. Dos de esos productos, un visor interactivo con los tipos de destino por predio en la comuna (el mapa interactivo "VISOR_USOS_PROVIDENCIA") y un mapa estático con los 5 usos que más se repiten en el área de estudio, se incluyen en el portafolio.
