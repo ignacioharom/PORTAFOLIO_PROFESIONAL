@@ -4,7 +4,7 @@ Colección de mapas y visualizaciones geoespaciales, estáticas e interactivas, 
 
 Los productos mostrados son versiones públicas de trabajos realizados en consultorías, investigaciones y proyectos personales. Los originales usan información privada y confidencial de los clientes, por lo que no pueden publicarse. En su lugar, cada ejemplo reproduce el mismo tipo de análisis o visualización con datos abiertos (INE, SII, Geoportal), de modo que se pueda ver el resultado y revisar cómo está hecho.
 
-El código se presenta como plantilla, por lo que es adaptable a otras comunas, territorios o conjuntos de datos modificando las rutas y los parámetros iniciales de cada código.
+El código se presenta como plantilla, por lo que es adaptable a otras comunas, territorios o conjuntos de datos modificando las rutas y los parámetros iniciales de cada script. Para consultar los visores interactivos (que no se ven en el preview o ventana de previsualización de GitHub), basta con descargar los archivos ".html" y abrirlos en un navegador.
 
 ## PROYECTOS: 
 
