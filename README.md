@@ -25,6 +25,12 @@ En primer lugar, se incluye un mapa con el factor de expansión corregido consid
 
 En segundo lugar, correspondiendo a un paso metodológico previo a la interpolación dasimétrica, se construyeron polígonos de Voronoi en torno a las antenas de telefonía, para así eventualmente recalcular el área de influencia correspondiente a cada una, y aplicar a éstos polígonos los factores de expansión escalados. Cabe destacar que a pesar de que en la consultoría como tal el análisis se haya hecho a escala regional, el mapa incluido, como parte de la prueba de método, toma como escala exclusivamente a la comuna de Providencia.
 
+#### 4. SINIESTROS DE TRÁNSITO Y LETALIDAD A ESCALA DE ZONA CENSAL EN LA REGIÓN DE VALPARAÍSO - AÑO 2025
+Como parte de un ejercicio didáctico para una clase del Diplomado de Análisis Espacial de Datos de la Universidad de Chile, se pudo elaborar un visor interactivo, a partir de datos de siniestros de tránsito de CONASET (Comisión Nacional de Seguridad de Tránsito). El mapa (el archivo html "") presenta la cantidad de siniestros y víctimas fatales* cada 100 eventos a escala de zona censal, en la región de Valparaíso.
+
+#### 5. ANÁLISIS DE CLUSTERIZACIÓN PARA CRIMINALIDAD A ESCALA COMUNAL EN LA REGIÓN DE VALPARAÍSO - AÑO 2025
+Otro ejercicio para una clase distinta del mismo programa académico comprende un análisis de clusterización con método LISA con datos de crímenes y víctimas para las distintas comunas de la región antes nombrada. El método LISA, en simple, permite identificar relaciones entre los valores que presentan distintas unidades espaciales contiguas en el espacio para una variable de interés específica, permitiendo agrupar en categorías Alto-Alto, Alto-Bajo, Bajo-Alto y Bajo-Bajo. El mapa (el archivo html "") presenta la categoría LISA dentro de la que cae cada comuna, así como el número de delitos y de víctimas.
+
 ## DATOS UTILIZADOS: 
 
 #### 1. División Política Administrativa 2023
