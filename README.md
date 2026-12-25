@@ -31,7 +31,7 @@ Como parte de un ejercicio didáctico para una clase del Diplomado de Análisis 
 #### 5. ANÁLISIS BIVARIADO ENTRE DELITOS Y VÍCTIMAS VIALES A ESCALA COMUNAL EN LA REGIÓN DE VALPARAÍSO - AÑO 2025
 Otro ejercicio para una clase distinta del mismo programa académico comprende un análisis espacial bivariado que relaciona la tasa de delitos (CEAD) por cada 100.000 habitantes y la tasa de víctimas viales totales (CONASET) por cada 100 siniestros, ambas suavizadas mediante Bayes empírico (EB), para las comunas continentales de la región. La dependencia espacial cruzada se evalúa mediante el índice I de Moran bivariado, mientras que la clasificación en el mapa agrupa cada comuna en cuadrantes respecto a la mediana de ambas tasas: Alto-Alto (ambos riesgos), Alto víctimas/Bajo delitos, Bajo víctimas/Alto delitos y Bajo-Bajo. El mapa (el archivo html "ANALISIS_BIVARIADO_SINIESTRALIDAD_CRIMINALIDAD.html") presenta el cuadrante correspondiente a cada comuna junto con sus tasas suavizadas de víctimas totales y de delitos. Cabe destacar que la elección de las variables utilizadas correspondió a un ejercicio de prueba de método bajo un contexto de ejemplificación durante la clase, por lo que la relación real entre ambas variables (víctimas viales y delitos) no es conclusiva por sí sola sin controles adicionales de significancia, correlación, regresión y posibles factores de confusión.
 
-## DATOS UTILIZADOS: 
+## DATOS UTILIZADOS 
 
 #### 1. División Política Administrativa 2023
 Recuperado de: https://geoportal.cl/geoportal/catalog/36391/division-politica-administrativa-2023
