@@ -47,3 +47,6 @@ Obtenida desde: https://www.sii.cl/servicios_online/1048-cartografia_digital-.ht
 
 #### 7. Estimaciones y Proyecciones de Población Base 2024 
 Obtenida de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
+
+#### 8. Siniestros de tránsito por tipo de vehículo
+https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
