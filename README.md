@@ -34,28 +34,28 @@ Otro ejercicio para una clase distinta del mismo programa académico comprende u
 ## DATOS UTILIZADOS: 
 
 #### 1. División Política Administrativa 2023
-Obtenida desde https://geoportal.cl/geoportal/catalog/36391/division-politica-administrativa-2023
+Recuperado de: https://geoportal.cl/geoportal/catalog/36391/division-politica-administrativa-2023
 
 #### 2. Cartografía País Censo 2024 
-Obtenida desde: https://censo2024.ine.gob.cl/resultados/
+Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
 #### 3. Base de microdatos - Personas Censo 2024
-Obtenida desde: https://censo2024.ine.gob.cl/resultados/
+Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
 #### 4. Índice de envejecimiento por sexo
-Obtenida desde: https://censo2024.ine.gob.cl/resultados/
+Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
 #### 5. Antenas en servicio Ley de Torres
-Obtenida desde: https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio-ley-de-torres
+Recuperado de: https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio-ley-de-torres
 
 #### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección)
-Obtenida desde: https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
+Recuperado de: https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
 
 #### 7. Estimaciones y Proyecciones de Población Base 2024 
-Obtenida de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
+Recuperado de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
 
 #### 8. Siniestros de tránsito por tipo de vehículo
-https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
+Recuperado de: https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
 
 #### 9. Delincuencia CEAD - Año 2025
-https://github.com/bastianolea/delincuencia_chile/tree/main/datos/procesados
+Recuperado de: https://github.com/bastianolea/delincuencia_chile/tree/main/datos/procesados
