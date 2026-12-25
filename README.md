@@ -31,31 +31,43 @@ Como parte de un ejercicio didáctico para una clase del Diplomado de Análisis 
 #### 5. ANÁLISIS BIVARIADO ENTRE DELITOS Y VÍCTIMAS VIALES A ESCALA COMUNAL EN LA REGIÓN DE VALPARAÍSO - AÑO 2025
 Otro ejercicio para una clase distinta del mismo programa académico comprende un análisis espacial bivariado que relaciona la tasa de delitos (CEAD) por cada 100.000 habitantes y la tasa de víctimas viales totales (CONASET) por cada 100 siniestros, ambas suavizadas mediante Bayes empírico (EB), para las comunas continentales de la región. La dependencia espacial cruzada se evalúa mediante el índice I de Moran bivariado, mientras que la clasificación en el mapa agrupa cada comuna en cuadrantes respecto a la mediana de ambas tasas: Alto-Alto (ambos riesgos), Alto víctimas/Bajo delitos, Bajo víctimas/Alto delitos y Bajo-Bajo. El mapa (el archivo html "ANALISIS_BIVARIADO_SINIESTRALIDAD_CRIMINALIDAD.html") presenta el cuadrante correspondiente a cada comuna junto con sus tasas suavizadas de víctimas totales y de delitos. Cabe destacar que la elección de las variables utilizadas correspondió a un ejercicio de prueba de método bajo un contexto de ejemplificación durante la clase, por lo que la relación real entre ambas variables (víctimas viales y delitos) no es conclusiva por sí sola sin controles adicionales de significancia, correlación, regresión y posibles factores de confusión.
 
+#### 6. INFRAESTRUCTURA VERDE EN LA COMUNA DE LA GRANJA: VEGETACIÓN (NDVI) Y NIVEL SOCIOECONÓMICO - PROYECTO STGO+
+En el marco del proyecto Stgo+ "Sistema de Infraestructura Verde", se elaboraron dos láminas cartográficas en QGIS sobre la comuna de La Granja, en la Región Metropolitana de Santiago. Ambas se basan en el índice de vegetación de diferencia normalizada (NDVI), calculado a partir de imágenes satelitales.
+
+La primera figura ("VEGETACION_NSE_LA_GRANJA") identifica la vegetación de la comuna a partir de una imagen del 8 de abril de 2023, usando un valor de corte de NDVI de 0,2, y cuantifica su superficie en metros cuadrados por zona del Índice Socio Material Territorial (ISMT). Cada zona incluye además un gráfico circular con la composición por grupo socioeconómico, de ABC1 a E.
+
+La segunda figura ("VARIACION_NDVI_LA_GRANJA") compara el NDVI entre mayo de 2022 y abril de 2023 a partir de cinco imágenes de meses distintos, y presenta un gráfico con la evolución del valor promedio por subtipo de área verde (parque, plaza, bandejón, recinto deportivo, rotonda y vegetación urbana).
+
+Estos dos productos fueron elaborados en QGIS. Para más detalles del proyecto, referirse a la siguiente web: https://infraestructuraverdesantiago.cl/visor-de-mapas-web/
+
 ## DATOS UTILIZADOS 
 
-#### 1. División Política Administrativa 2023
+#### 1. División Política Administrativa 2023 - Infraestructura de Datos Espaciales
 Recuperado de: https://geoportal.cl/geoportal/catalog/36391/division-politica-administrativa-2023
 
-#### 2. Cartografía País Censo 2024 
+#### 2. Cartografía País Censo 2024 - Instituto Nacional de Estadísticas
 Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
-#### 3. Base de microdatos - Personas Censo 2024
+#### 3. Base de microdatos de personas, Censo 2024 - Instituto Nacional de Estadísticas
 Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
-#### 4. Índice de envejecimiento por sexo
+#### 4. Índice de envejecimiento por sexo - Instituto Nacional de Estadísticas
 Recuperado de: https://censo2024.ine.gob.cl/resultados/
 
-#### 5. Antenas en servicio Ley de Torres
+#### 5. Antenas en servicio Ley de Torres - Infraestructura de Datos Espaciales
 Recuperado de: https://geoportal.cl/geoportal/catalog/35911/antenas-en-servicio-ley-de-torres
 
-#### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección)
+#### 6. Sitios Prediales SII Comuna de Providencia (o para comuna a elección) - Sistema de Impuestos Internos
 Recuperado de: https://www.sii.cl/servicios_online/1048-cartografia_digital-.html
 
-#### 7. Estimaciones y Proyecciones de Población Base 2024 
+#### 7. Estimaciones y Proyecciones de Población Base 2024 - Instituto Nacional de Estadísticas 
 Recuperado de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/eepp2024.pdf?sfvrsn=f8847283_2
 
-#### 8. Siniestros de tránsito por tipo de vehículo
+#### 8. Siniestros de tránsito por tipo de vehículo - CONASET 
 Recuperado de: https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
 
-#### 9. Delincuencia CEAD - Año 2025
+#### 9. Delincuencia Año 2025 - Centro de Estudios y Análisis del Delito
 Recuperado de: https://github.com/bastianolea/delincuencia_chile/tree/main/datos/procesados
+
+#### 10. Áreas Verdes - Ministerio de Vivienda y Urbanismo/Instituto Nacional de Estadísticas
+https://ide.minvu.cl/datasets/areas-verdes-minvu-ine/about
