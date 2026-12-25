@@ -6,6 +6,18 @@ Los productos mostrados son versiones públicas de trabajos realizados en consul
 
 El código se presenta como plantilla, por lo que es adaptable a otras comunas, territorios o conjuntos de datos modificando las rutas y los parámetros iniciales de cada código.
 
+## PROYECTOS: 
+
+#### 1. TIPOS DE USO/DESTINO DE SITIOS PREDIALES - COMUNA DE PROVIDENCIA
+En el contexto de consultoría, usando datos de la cartografía predial oficial publicada por el Sistema de Impuestos Internos, se elaboraron diversos productos referentes a la descripción y caracterización de los distintos tipos de uso de suelo (siendo el término de "Destino" el que usa oficialmente el SII en sus bases de datos) de los sitios prediales de la comuna de Providencia, en la Región Metropolitana de Santiago. Dos de esos productos, un visor interactivo con los tipos de destino por predio en la comuna (el mapa interactivo "VISOR_USOS_PROVIDENCIA") y un mapa estático con los 5 usos que más se repiten en el área de estudio, se incluyen en el portafolio.
+
+#### 2. ZONAS AZULES Y DISTRIBUCIÓN DE POBLACIÓN ADULTA MAYOR EN CHILE
+En otro ámbito, en el de una investigación académica cancelada, se usaron la Cartografía Censal y los Microdatos a escala persona; productos generados con la información levantada en el censo 2024. Para este proyecto, se generaron una serie de gráficos y mapas, siendo estos últimos desde los cuales se seleccionaron algunos de los ejemplos más ilustrativos que se incluyen en el presente portafolio. 
+
+En cuanto a los análisis en particular, se buscó comparar la distribución espacial de dos grupos etarios del segmento de adultos mayores: los tramos entre 65 y 84 años de edad, y el de 85 o más años. Además de los análisis de distribución simple con grilla hexagonal H3 (los mapas "POB_85_H3_CENTRO" y "POB_65_84_H3_CENTRO"), para obtener distintas interpretaciones, se aplicaron varias técnicas y metodologías específicas para sub-análisis varios en ambos grupos etarios, como el Índice de Localización (en inglés "Location Quotient", comúnmente abreviado "LQ", en los mapas "LQ_POB_85_CENTRO", "LQ_POB_6584_CENTRO"), el método LISA (en inglés "Local Indicators of Spacial Association", en los mapas "LISA_POB_85_CENTRO" y "LISA_POB_6584_CENTRO") y el Índice de Envejecimiento (en los mapas "IND_ENV_NAC_CENTRO" y "IND_ENV_COM_CENTRO") a escala comunal. 
+
+Si bien el análisis tomó como escala todo Chile continental, se seleccionaron los mapas correspondientes a la zona centro-sur de Chile, dado que son aquellos donde se observa más variación en la distribución espacial que devuelve cada método, permitiendo ilustrar sus diferencias y diferentes utilidades y aplicaciones.
+
 ## DATOS UTILIZADOS: 
 
 #### 1. División Política Administrativa 2023
