@@ -18,6 +18,13 @@ En cuanto a los análisis en particular, se buscó comparar la distribución esp
 
 Si bien el análisis tomó como escala todo Chile continental, se seleccionaron los mapas correspondientes a la zona centro-sur de Chile, dado que son aquellos donde se observa más variación en la distribución espacial que devuelve cada método, permitiendo ilustrar sus diferencias y diferentes utilidades y aplicaciones.
 
+#### 2. FACTOR DE EXPANSIÓN POBLACIONAL E INTERPOLACIÓN DASIMÉTRICA MEDIANTE ANTENAS DE TELEFONÍA
+Nuevamente en el contexto de consultoría, en el marco de un proyecto que buscaba la obtención del factores de expansión poblacionales a escala administrativa/espacial de manzana-entidad mediante la interpolación dasimétrica con el uso de antenas de telefonía, se elaboraron productos varios, desde los cuales se seleccionaron algunos de los más ilustrativos. Cabe mencionar que, por confidencialidad, los valores presentes en las figuras son referenciales y no corresponden a los resultados reales. De igual manera, la capa de puntos utilizada para la figura de "ANTENAS_PROVIDENCIA_VORONOI" corresponde a la capa de antenas de telefonía pública obtenida desde el Geoportal de IDE Chile.
+
+En primer lugar, se incluye un mapa con el factor de expansión corregido considerando registros CDR ("call detail record", signo de actividad telefónica, ver mapa "FACTOR_EXPANSION_RM") a escala comunal para la región Metropolitana de Santiago.
+
+En segundo lugar, correspondiendo a un paso metodológico previo a la interpolación dasimétrica, se construyeron polígonos de Voronoi en torno a las antenas de telefonía, para así eventualmente recalcular el área de influencia correspondiente a cada una, y aplicar a éstos polígonos los factores de expansión escalados. Cabe destacar que a pesar de que en la consultoría como tal el análisis se haya hecho a escala regional, el mapa incluido, como parte de la prueba de método, toma como escala exclusivamente a la comuna de Providencia.
+
 ## DATOS UTILIZADOS: 
 
 #### 1. División Política Administrativa 2023
