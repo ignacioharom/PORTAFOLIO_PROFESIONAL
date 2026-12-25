@@ -50,3 +50,6 @@ Obtenida de: https://www.ine.gob.cl/docs/default-source/prensa-y-comunicacion/ee
 
 #### 8. Siniestros de tránsito por tipo de vehículo
 https://www.observatoriologistico.cl/datos/siniestros-de-transito-por-tipo-de-vehiculo
+
+#### 9. Delincuencia CEAD - Año 2025
+https://github.com/bastianolea/delincuencia_chile/tree/main/datos/procesados
